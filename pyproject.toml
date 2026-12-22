@@ -86,7 +86,7 @@ api = [
     "uvicorn[standard]>=0.32.0",
 ]
 webui = [
-    "gradio>=5.0.0",
+    "gradio>=6.16.0",
 ]
 qwen = [
     "mlx-lm>=0.24.0",
